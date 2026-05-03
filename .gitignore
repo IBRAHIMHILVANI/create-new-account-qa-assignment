@@ -1,0 +1,6 @@
+.junit/
+target/
+.DS_Store
+*.class
+*.log
+
