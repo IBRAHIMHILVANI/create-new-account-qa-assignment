@@ -102,11 +102,28 @@ GitHub Actions is configured in:
 
 The workflow runs on every push and pull request. It checks out the code, sets up Java 21, runs the JUnit test script, and uploads test reports from `target/test-results`.
 
-## Git Evidence To Show
+## GitHub Evidence
 
-During the presentation, show:
+Repository:
+
+```text
+https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment
+```
+
+Pull request:
+
+```text
+https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/pull/1
+```
+
+Automated test result:
+
+```text
+https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/actions/runs/25275713130
+```
+
+Commit history includes:
 
 - Commit history with validation, test, CI, and documentation commits.
 - Pull request for the Create New Account test implementation.
 - Automated GitHub Actions result for the pull request.
-

@@ -45,3 +45,8 @@ The workflow runs automatically on every push and pull request:
 
 It sets up Java, runs `bash scripts/test.sh`, and uploads the JUnit XML reports as a workflow artifact.
 
+## Assignment Evidence
+
+- Repository: <https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment>
+- Pull request: <https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/pull/1>
+- Automated test result: <https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/actions/runs/25275713130>
