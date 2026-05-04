@@ -1,6 +1,9 @@
 # Create New Account Page QA Report
 
-Prepared by: Ibrahim Hilvani
+Prepared by:
+
+- Ibrahim Hilvani - 221504918
+- Nourullah Almohamad - 221504921
 
 ## Objective
 
@@ -127,3 +130,15 @@ Commit history includes:
 - Commit history with validation, test, CI, and documentation commits.
 - Pull request for the Create New Account test implementation.
 - Automated GitHub Actions result for the pull request.
+
+Presentation file:
+
+```text
+presentation/Create_New_Account_QA_Team_Presentation.pptx
+```
+
+Speaking script:
+
+```text
+PRESENTATION_SCRIPT.md
+```

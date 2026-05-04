@@ -1,6 +1,11 @@
 # Create New Account QA Assignment
 
 This project tests the submit feature for a **Create New Account** page.
+
+Team:
+
+- Ibrahim Hilvani - 221504918
+- Nourullah Almohamad - 221504921
 It validates these inputs:
 
 - First Name
@@ -50,3 +55,5 @@ It sets up Java, runs `bash scripts/test.sh`, and uploads the JUnit XML reports 
 - Repository: <https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment>
 - Pull request: <https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/pull/1>
 - Automated test result: <https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/actions/runs/25275713130>
+- Presentation: `presentation/Create_New_Account_QA_Team_Presentation.pptx`
+- Speaking script: `PRESENTATION_SCRIPT.md`
