@@ -21,7 +21,7 @@ https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/actions/workf
 
 One successful run:
 
-https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/actions/runs/25275840305
+https://github.com/IBRAHIMHILVANI/create-new-account-qa-assignment/actions/runs/25307074623
 
 ## What To Upload
 
@@ -38,6 +38,7 @@ The ZIP should include:
 - `REPORT.md`
 - `PRESENTATION_SCRIPT.md`
 - `presentation/Create_New_Account_QA_Team_Presentation.pptx`
+- `presentation/screenshots/`
 - this submission details file
 
 If Classroom allows multiple uploads, upload the ZIP plus the PPTX separately so the instructor can open the presentation quickly.

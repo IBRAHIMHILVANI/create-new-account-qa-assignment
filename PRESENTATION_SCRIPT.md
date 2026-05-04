@@ -1,5 +1,7 @@
 # Presentation Speaking Script
 
+This script is only for rehearsal. The PowerPoint slides do not include speaking assignments.
+
 Team:
 
 - Ibrahim Hilvani - 221504918
@@ -8,7 +10,7 @@ Team:
 ## Speaker Split
 
 - Ibrahim presents slides 1-6.
-- Nourullah presents slides 7-13.
+- Nourullah presents slides 7-14.
 
 ## Slide-by-slide Script
 
@@ -26,7 +28,7 @@ The assignment required unit testing, at least 15 test cases, assertions, setup 
 
 ### Slide 4 - Ibrahim
 
-As a team, we split the presentation and the work clearly. Ibrahim explains the page risk, the validation contract, and the test design techniques. Nourullah explains the JUnit implementation, negative testing, GitHub Actions, and the final evidence.
+This slide shows our team information. We worked as a two-person QA team and focused on proving that the Create New Account submit feature rejects invalid input and accepts valid input.
 
 ### Slide 5 - Ibrahim
 
@@ -54,13 +56,16 @@ In JUnit, setup creates a fixed clock and a valid reusable form before every tes
 
 ### Slide 11 - Nourullah
 
-The project is automated with GitHub Actions. Every push and pull request checks out the repository, installs Java 21, runs `bash scripts/test.sh`, and uploads the JUnit XML reports. This means the tests run by themselves.
+This screenshot shows the GitHub repository. The project contains the Java source code, JUnit tests, GitHub Actions workflow, report, presentation, and submission files in one organized repository.
 
 ### Slide 12 - Nourullah
 
-For evidence, we have commit history, Pull Request number 1, and successful GitHub Actions results. This proves that the tests were not only run locally, but also automatically by CI.
+This screenshot shows Pull Request number 1. The PR includes our changes and gives the instructor proof of commit history, review workflow, and automated checks.
 
 ### Slide 13 - Nourullah
 
-For Google Classroom, the best submission is a ZIP containing the project, report, presentation, and a small links document. If only one upload is allowed, we upload the ZIP and add the GitHub repository link in the Classroom comment.
+This screenshot shows a successful GitHub Actions run. It proves that the test suite ran automatically in CI, not only on our local computer.
 
+### Slide 14 - Nourullah
+
+For Google Classroom, the best submission is a ZIP containing the project, report, presentation, and a small links document. If only one upload is allowed, we upload the ZIP and add the GitHub repository link in the Classroom comment.
