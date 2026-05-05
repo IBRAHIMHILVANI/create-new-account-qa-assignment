@@ -68,4 +68,4 @@ This screenshot shows a successful GitHub Actions run. It proves that the test s
 
 ### Slide 14 - Nourullah
 
-For Google Classroom, the best submission is a ZIP containing the project, report, presentation, and a small links document. If only one upload is allowed, we upload the ZIP and add the GitHub repository link in the Classroom comment.
+Thank you for listening. This closes the presentation after showing the test strategy, automated JUnit results, and GitHub evidence.
